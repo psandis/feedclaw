@@ -29,7 +29,7 @@ ARTICLES:
 ${articleList}`;
 
   if (provider === "anthropic") {
-    return callAnthropic(prompt, model || "claude-sonnet-4-20250514");
+    return callAnthropic(prompt, model || "claude-sonnet-5-5");
   }
   return callOpenAI(prompt, model || "gpt-4o");
 }

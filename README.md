@@ -194,7 +194,7 @@ Optional config file at `~/.feedclaw/config.json`:
 ```json
 {
   "defaultProvider": "anthropic",
-  "defaultModel": "claude-sonnet-4-20250514",
+  "defaultModel": "claude-sonnet-5-5",
   "defaultFormat": "terminal",
   "digestSince": "24h"
 }
@@ -202,11 +202,11 @@ Optional config file at `~/.feedclaw/config.json`:
 
 Environment variables:
 
-| Variable | Description |
-|----------|-------------|
-| `ANTHROPIC_API_KEY` | Anthropic API key for digest generation |
-| `OPENAI_API_KEY` | OpenAI API key for digest generation |
-| `FEEDCLAW_HOME` | Custom data directory (default: `~/.feedclaw/`) |
+| Variable            | Description                                     |
+| ------------------- | ----------------------------------------------- |
+| `ANTHROPIC_API_KEY` | Anthropic API key for digest generation         |
+| `OPENAI_API_KEY`    | OpenAI API key for digest generation            |
+| `FEEDCLAW_HOME`     | Custom data directory (default: `~/.feedclaw/`) |
 
 ```bash
 # macOS / Linux
@@ -235,11 +235,14 @@ Once installed globally (`npm install -g feedclaw`), add a `SKILL.md` to your wo
 
 ```markdown
 ---
+
 name: feedclaw
 description: Fetch RSS feeds and generate AI news digests
 version: 1.0.0
 requires_binaries:
-  - feedclaw
+
+- feedclaw
+
 ---
 
 When the user asks about news, feeds, or digests, use the `feedclaw` CLI:
@@ -253,12 +256,12 @@ When the user asks about news, feeds, or digests, use the `feedclaw` CLI:
 
 Default feeds live in `feeds/default.json`. Edit the file or submit a PR to add feeds.
 
-| Bundle | Feeds |
-|--------|-------|
-| `ai` | MIT Technology Review, OpenAI, Google AI, Hugging Face, Lil'Log |
-| `dev` | GitHub Blog, Cloudflare, Stripe Engineering, Meta Engineering |
-| `openclaw` | Peter Steinberger (steipete), OpenClaw Newsletter |
-| `news` | Hacker News, Techmeme, Ars Technica, The Verge |
+| Bundle     | Feeds                                                           |
+| ---------- | --------------------------------------------------------------- |
+| `ai`       | MIT Technology Review, OpenAI, Google AI, Hugging Face, Lil'Log |
+| `dev`      | GitHub Blog, Cloudflare, Stripe Engineering, Meta Engineering   |
+| `openclaw` | Peter Steinberger (steipete), OpenClaw Newsletter               |
+| `news`     | Hacker News, Techmeme, Ars Technica, The Verge                  |
 
 ## Development
 

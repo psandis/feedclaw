@@ -39,8 +39,7 @@ export async function generateDigest(opts: DigestOptions): Promise<string> {
     return "No new articles found for the given time period.";
   }
 
-  const model =
-    opts.model || (opts.provider === "anthropic" ? "claude-sonnet-4-20250514" : "gpt-4o");
+  const model = opts.model || (opts.provider === "anthropic" ? "claude-sonnet-5-5" : "gpt-4o");
 
   const summary = await summarizeArticles(articles, opts.provider, model);
 
